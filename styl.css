@@ -1,0 +1,103 @@
+/* Klipni – web. Barvy stejné jako v aplikaci (klipni/vzhled.py). Žádná písma ani skripty odjinud. */
+:root {
+  --pozadi: #0c0a16;
+  --karta: #171328;
+  --okraj: #352d57;
+  --text: #f5f3fb;
+  --tlumeny: #9d97b8;
+  --akcent: #1ff8ad;
+  --akcent-hover: #6bffcb;
+  --na-akcentu: #0e0a1f;
+  --fialova: #7c4dff;
+  --fialova-svetla: #b39cff;
+}
+
+* { box-sizing: border-box; }
+
+html { color-scheme: dark; }
+
+body {
+  margin: 0;
+  background: var(--pozadi);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+a { color: var(--akcent); }
+a:hover { color: var(--akcent-hover); }
+
+.obal { max-width: 880px; margin: 0 auto; padding: 0 22px; }
+
+header.hlavni {
+  padding: 56px 0 40px;
+  text-align: center;
+  background: radial-gradient(ellipse at top, rgba(124, 77, 255, 0.28), transparent 65%);
+}
+
+header.hlavni img { width: 104px; height: 104px; border-radius: 22px; }
+
+h1 { font-size: 46px; margin: 14px 0 4px; letter-spacing: 0.5px; }
+h2 { font-size: 27px; margin: 44px 0 14px; }
+h3 { font-size: 19px; margin: 0 0 6px; }
+
+.podtitul { color: var(--tlumeny); font-size: 20px; margin: 0 auto 26px; max-width: 620px; }
+
+.tlacitko {
+  display: inline-block;
+  background: var(--akcent);
+  color: var(--na-akcentu);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 13px 28px;
+  border-radius: 12px;
+}
+.tlacitko:hover { background: var(--akcent-hover); color: var(--na-akcentu); }
+
+.mala { color: var(--tlumeny); font-size: 14px; }
+
+.mrizka { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+
+.karta {
+  background: var(--karta);
+  border: 1px solid var(--okraj);
+  border-radius: 16px;
+  padding: 18px 20px;
+}
+.karta p { margin: 0; color: var(--tlumeny); }
+
+.upozorneni {
+  background: var(--karta);
+  border-left: 4px solid var(--fialova);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin: 18px 0;
+}
+
+ol, ul { padding-left: 24px; }
+li { margin: 4px 0; }
+
+code {
+  background: var(--karta);
+  border: 1px solid var(--okraj);
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-size: 15px;
+}
+
+hr { border: 0; border-top: 1px solid var(--okraj); margin: 48px 0; }
+
+footer {
+  border-top: 1px solid var(--okraj);
+  margin-top: 56px;
+  padding: 26px 0 40px;
+  color: var(--tlumeny);
+  font-size: 14px;
+}
+footer a { color: var(--fialova-svetla); }
+
+/* Zásady ochrany soukromí */
+.dokument h1 { font-size: 36px; margin-top: 40px; }
+.dokument h2 { font-size: 23px; margin-top: 32px; }
+.zpet { display: inline-block; margin-top: 28px; }

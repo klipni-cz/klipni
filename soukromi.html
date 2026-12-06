@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zásady ochrany soukromí – Klipni / Privacy Policy</title>
+  <link rel="icon" type="image/png" href="ikona.png">
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<!-- Stejný obsah jako ZASADY_SOUKROMI.md. Když změníš jedno, změň i druhé. -->
+
+<main class="obal dokument">
+  <a class="zpet" href="index.html">← Klipni</a>
+
+  <h1>Zásady ochrany soukromí – Klipni</h1>
+  <p>Platí od 6. 12. 2026. (<a href="#english">English version below.</a>)</p>
+  <p>Kontakt: <a href="mailto:rudaplesingr@gmail.com">rudaplesingr@gmail.com</a></p>
+
+  <h2>Krátce</h2>
+  <p>Klipni je program, který běží jen na tvém počítači. Nemá žádný server.
+    Autorovi Klipni se nic neposílá: žádné statistiky, žádné sledování, žádné
+    reklamy. Tvoje údaje nikomu neprodáváme ani nepředáváme.</p>
+
+  <h2>Co Klipni dělá s daty</h2>
+  <ul>
+    <li><strong>Streamy.</strong> Když hlídáš kanál, Klipni stahuje veřejný obraz a zvuk streamu
+      (přes program streamlink) a průběžný záznam drží jen dočasně ve složce
+      <code>%LOCALAPPDATA%\Klipni</code>. Hotové klipy ukládá do složky Videa na tvém počítači.</li>
+    <li><strong>Titulky.</strong> Řeč v klipu přepisuje model Whisper přímo na tvém počítači. Model
+      se jednou stáhne ze serveru Hugging Face; nahrávky se nikam neposílají.</li>
+    <li><strong>Chat.</strong> Pro hledání zajímavých chvil může Klipni číst veřejný chat streamu
+      (Twitch anonymně, YouTube přes oficiální API, jen když zadáš vlastní klíč).
+      Chat se nikam neukládá ani neposílá.</li>
+    <li><strong>Nastavení</strong> je v souboru <code>%APPDATA%\Klipni\nastaveni.json</code> na tvém počítači.</li>
+  </ul>
+
+  <h2>Přihlášení přes Google a nahrávání na YouTube</h2>
+  <p>Přihlášení je dobrovolné a slouží jen k tomu, abys mohl hotový klip nahrát na
+    svůj kanál YouTube.</p>
+  <ul>
+    <li>Klipni žádá Google jen o tato oprávnění:
+      <ul>
+        <li><strong>nahrávat videa na tvůj kanál YouTube</strong> (<code>youtube.upload</code>),</li>
+        <li><strong>číst údaje tvého účtu YouTube</strong> (<code>youtube.readonly</code>) – Klipni z nich
+          použije jen jméno a ID kanálu, aby ukázal, kdo je přihlášený.</li>
+      </ul>
+    </li>
+    <li>Video se nahraje <strong>jen když u klipu klikneš na Nahrát</strong>. Název, popis a
+      viditelnost vybíráš ty.</li>
+    <li>Heslo k účtu Google Klipni nikdy nevidí – zadáváš ho jen na stránce Googlu.</li>
+    <li>Přihlášení (tzv. obnovovací token) a jméno kanálu se ukládají <strong>jen na tvém
+      počítači</strong>, zašifrované pomocí Windows (DPAPI), v souboru
+      <code>%APPDATA%\Klipni\google_ucet.bin</code>. Údaje od Googlu se nikam jinam neposílají,
+      nikomu se nepředávají a nepoužívají se k reklamě ani k trénování umělé inteligence.</li>
+    <li>Data posílá Klipni jen přímo Googlu (přihlášení a nahrání videa).</li>
+    <li><strong>Zrušení přístupu:</strong> tlačítko <strong>Odhlásit</strong> na stránce Přihlášení zruší přístup
+      u Googlu a smaže uložené přihlášení. Přístup můžeš zrušit i na
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Nahráváním souhlasíš s <a href="https://www.youtube.com/t/terms">Podmínkami služby YouTube</a>.
+      Jak Google zachází s tvými údaji, popisují
+      <a href="https://policies.google.com/privacy">Zásady ochrany soukromí Google</a>.</li>
+  </ul>
+  <p>Používání a předávání informací získaných z Google API se řídí
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Zásadami pro
+    uživatelská data služeb Google API</a>, včetně požadavků na omezené použití (Limited Use).</p>
+
+  <h2>Smazání dat</h2>
+  <p>Všechno, co Klipni uložil, smažeš takto: <strong>Odhlásit</strong> (pokud jsi přihlášený),
+    pak smaž složku s programem Klipni, složky <code>%APPDATA%\Klipni</code> a
+    <code>%LOCALAPPDATA%\Klipni</code> a podle potřeby své klipy ve složce Videa.</p>
+
+  <h2>Změny</h2>
+  <p>Když se tyto zásady změní, nová verze bude u nové verze Klipni a na této stránce,
+    s novým datem nahoře.</p>
+
+  <hr>
+
+  <section id="english" lang="en">
+    <h1>Privacy Policy – Klipni</h1>
+    <p>Effective 6 December 2026.</p>
+    <p>Contact: <a href="mailto:rudaplesingr@gmail.com">rudaplesingr@gmail.com</a></p>
+
+    <h2>Summary</h2>
+    <p>Klipni is a desktop application that runs only on your computer. It has no
+      server. Nothing is sent to the developer of Klipni: no analytics, no tracking,
+      no ads. We do not sell or share your data.</p>
+
+    <h2>How Klipni handles data</h2>
+    <ul>
+      <li><strong>Streams.</strong> While watching a channel, Klipni downloads the public video and
+        audio of the stream (using streamlink) and keeps the rolling recording only
+        temporarily in <code>%LOCALAPPDATA%\Klipni</code>. Finished clips are saved to your
+        Videos folder.</li>
+      <li><strong>Subtitles.</strong> Speech is transcribed locally by a Whisper model. The model is
+        downloaded once from Hugging Face; recordings are never uploaded.</li>
+      <li><strong>Chat.</strong> To find interesting moments, Klipni may read the stream's public
+        chat (Twitch anonymously; YouTube through the official API only if you enter
+        your own API key). Chat is not stored or sent anywhere.</li>
+      <li><strong>Settings</strong> are stored in <code>%APPDATA%\Klipni\nastaveni.json</code> on your computer.</li>
+    </ul>
+
+    <h2>Google sign-in and YouTube uploads</h2>
+    <p>Signing in is optional. It is used only to upload finished clips to your own
+      YouTube channel.</p>
+    <ul>
+      <li>Klipni requests only these Google scopes:
+        <ul>
+          <li><code>https://www.googleapis.com/auth/youtube.upload</code> – to upload videos to your
+            YouTube channel;</li>
+          <li><code>https://www.googleapis.com/auth/youtube.readonly</code> – Klipni uses only your
+            channel name and channel ID, to show which account is signed in.</li>
+        </ul>
+      </li>
+      <li>A video is uploaded <strong>only when you click Upload (Nahrát)</strong> for a clip. You
+        choose its title, description and visibility.</li>
+      <li>Klipni never sees your Google password; you enter it only on Google's page.</li>
+      <li>The refresh token and channel name are stored <strong>only on your computer</strong>,
+        encrypted with Windows DPAPI, in <code>%APPDATA%\Klipni\google_ucet.bin</code>. Data
+        received from Google is not sent anywhere else, is not shared with anyone and is not
+        used for advertising or to train AI models.</li>
+      <li>Klipni sends data only directly to Google (sign-in and video upload).</li>
+      <li><strong>Revoking access:</strong> the <strong>Odhlásit</strong> (Sign out) button revokes the token at
+        Google and deletes it from your computer. You can also revoke access at
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li>By uploading you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+        See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for how
+        Google handles your data.</li>
+    </ul>
+    <p>Klipni's use and transfer to any other app of information received from Google
+      APIs will adhere to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+      User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Deleting your data</h2>
+    <p>Click <strong>Odhlásit</strong> (if signed in), then delete the Klipni program folder, the
+      folders <code>%APPDATA%\Klipni</code> and <code>%LOCALAPPDATA%\Klipni</code>, and, if you wish, your
+      clips in the Videos folder.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will ship with the new version of
+      Klipni and be published on this page, with a new date at the top.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="obal">
+    <p><a href="index.html">Klipni</a> · © 2026 Klipni</p>
+  </div>
+</footer>
+
+</body>
+</html>

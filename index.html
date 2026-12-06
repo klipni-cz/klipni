@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Klipni – automatické klipy ze streamů</title>
+  <meta name="description" content="Klipni je program pro Windows zdarma. Hlídá živý stream, sám najde zajímavé chvíle a vyrobí z nich krátké klipy s titulky.">
+  <link rel="icon" type="image/png" href="ikona.png">
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+
+<header class="hlavni">
+  <div class="obal">
+    <img src="ikona.png" alt="Logo Klipni">
+    <h1>Klipni</h1>
+    <p class="podtitul">Program pro Windows zdarma. Hlídá živý stream, sám najde zajímavé chvíle
+      a vyrobí z nich krátké klipy s titulky.</p>
+    <!-- ZIP je v GitHub Releases (github.com/klipni-cz/klipni). U nové verze změň název souboru. -->
+    <a class="tlacitko" href="https://github.com/klipni-cz/klipni/releases/latest/download/Klipni-1.0.0-windows.zip">Stáhnout Klipni 1.0.0</a>
+    <p class="mala">Windows 10 nebo 11 (64bit) · ZIP, asi 170 MB ·
+      <a href="#english">English below</a></p>
+  </div>
+</header>
+
+<main class="obal">
+
+  <h2>Co Klipni umí</h2>
+  <div class="mrizka">
+    <div class="karta">
+      <h3>Hlídá kanály</h3>
+      <p>Kick, Twitch i YouTube. Vložíš odkaz na kanál a Klipni počká, až začne vysílat.</p>
+    </div>
+    <div class="karta">
+      <h3>Najde zajímavé chvíle</h3>
+      <p>Pozná je podle zvuku, hlasu a chatu. Nemusíš stream sledovat celý.</p>
+    </div>
+    <div class="karta">
+      <h3>Vyrobí klipy s titulky</h3>
+      <p>Na výšku pro Shorts a TikTok i na šířku. Titulky přepíše přímo ve tvém počítači.</p>
+    </div>
+    <div class="karta">
+      <h3>Nahraje na YouTube</h3>
+      <p>Když chceš, přihlásíš se přes Google a hotový klip nahraješ na svůj kanál jedním kliknutím.</p>
+    </div>
+  </div>
+
+  <div class="upozorneni">
+    Klipuj jen streamery, kteří to dovolují, a dodržuj pravidla streamovacích platforem.
+  </div>
+
+  <h2>Jak začít</h2>
+  <ol>
+    <li>Stáhni ZIP a rozbal ho (pravým tlačítkem → <em>Extrahovat vše…</em>).</li>
+    <li>V rozbalené složce dvakrát klikni na <code>Spustit Klipni.cmd</code>.
+      Když Windows napíše „Systém Windows ochránil váš počítač“, klikni na
+      <em>Další informace</em> → <em>Přesto spustit</em>.</li>
+    <li>Na ploše se objeví zástupce Klipni. Příště spouštěj Klipni přes něj.</li>
+    <li>Když chybí program FFmpeg (stříhání videa), Klipni nabídne, že ho nainstaluje.</li>
+    <li>V Nastavení jednou stáhni model titulků. Hotovo.</li>
+  </ol>
+  <p>Hotové klipy najdeš v Klipni na stránce Klipy a ve složce <code>Videa\Hotová videa</code>.</p>
+
+  <h2>Přihlášení přes Google a YouTube</h2>
+  <p>Přihlášení je dobrovolné. Klipni ho potřebuje jen k jedné věci: aby mohl hotový klip
+    nahrát na <strong>tvůj vlastní kanál YouTube</strong>, když u klipu klikneš na
+    <em>Na YouTube</em>.</p>
+  <ul>
+    <li>Klipni žádá Google jen o dvě oprávnění: <strong>nahrávat videa</strong> na tvůj kanál
+      a <strong>zjistit jméno tvého kanálu</strong>, aby ti ukázal, kam se bude nahrávat.</li>
+    <li>Nic se nenahrává samo. Název, popis a viditelnost videa vybíráš ty.</li>
+    <li>Heslo zadáváš jen na stránce Googlu. Přihlášení zůstane zašifrované jen ve tvém počítači.</li>
+    <li>Klipni nemá žádný server a autorovi se nic neposílá: žádné statistiky ani sledování.</li>
+    <li>Přístup zrušíš tlačítkem <em>Odhlásit</em> v Klipni nebo na
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  </ul>
+  <p>Podrobnosti jsou v <a href="soukromi.html">Zásadách ochrany soukromí</a>.</p>
+
+  <h2>Licence</h2>
+  <p>Klipni je zdarma pro osobní i výdělečné použití. Neupravený program smíš dát dalším lidem.
+    Nesmíš ho prodávat ani šířit upravené verze. Celé znění je v souboru <code>LICENSE</code>
+    ve staženém ZIPu, licence použitých součástí jiných autorů v <code>THIRD_PARTY_LICENSES.md</code>
+    a ve složce <code>licence</code>.</p>
+
+  <hr>
+
+  <section id="english" lang="en">
+    <h2>Klipni in English</h2>
+    <p>Klipni is a free Windows desktop app. It watches live streams on Kick, Twitch and YouTube
+      that the user is allowed to clip, finds highlights automatically (from audio, voice and chat)
+      and makes short vertical or horizontal clips with subtitles. Speech is transcribed locally
+      on the user's computer.</p>
+
+    <h3>How Klipni uses Google user data</h3>
+    <p>Signing in with Google is optional. It is used only to upload a finished clip to the user's
+      own YouTube channel when the user clicks the upload button for that clip.</p>
+    <ul>
+      <li><code>youtube.upload</code> – to upload the one video the user chose, with the title,
+        description and privacy status the user set in the upload dialog. Nothing is uploaded in
+        the background.</li>
+      <li><code>youtube.readonly</code> – only to read the name and ID of the user's channel,
+        to show which channel the clips will be uploaded to.</li>
+      <li>The sign-in token and channel name are stored only on the user's computer, encrypted
+        with Windows DPAPI. Klipni has no server; no Google user data is sent to the developer
+        or to anyone else, and none of it is used for advertising or to train AI models.</li>
+      <li>Users can revoke access with the <em>Odhlásit</em> (Sign out) button in Klipni or at
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    </ul>
+    <p>Klipni's use and transfer to any other app of information received from Google APIs will
+      adhere to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+      User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>Read the full <a href="soukromi.html#english">Privacy Policy</a>.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="obal">
+    <p><a href="soukromi.html">Zásady ochrany soukromí</a> ·
+      <a href="soukromi.html#english">Privacy Policy</a> ·
+      <a href="https://www.youtube.com/t/terms">Podmínky služby YouTube / YouTube Terms of Service</a></p>
+    <p>© 2026 Klipni. Klipni není spojený se společností Google, YouTube, Kick ani Twitch.
+      YouTube je ochranná známka společnosti Google LLC. /
+      Klipni is not affiliated with Google, YouTube, Kick or Twitch.
+      YouTube is a trademark of Google LLC.</p>
+  </div>
+</footer>
+
+</body>
+</html>
