@@ -17,7 +17,7 @@
     <p class="podtitul">Program pro Windows zdarma. Hlídá živý stream, sám najde zajímavé chvíle
       a vyrobí z nich krátké klipy s titulky.</p>
     <!-- ZIP je v GitHub Releases (github.com/klipni-cz/klipni). U nové verze změň název souboru. -->
-    <a class="tlacitko" href="https://github.com/klipni-cz/klipni/releases/latest/download/Klipni-1.0.0-windows.zip">Stáhnout Klipni 1.0.0</a>
+    <a class="tlacitko" href="https://github.com/klipni-cz/klipni/releases/latest/download/Klipni-1.1.0-windows.zip">Stáhnout Klipni 1.1.0</a>
     <p class="mala">Windows 10 nebo 11 (64bit) · ZIP, asi 170 MB ·
       <a href="#english">English below</a></p>
   </div>
@@ -29,7 +29,7 @@
   <div class="mrizka">
     <div class="karta">
       <h3>Hlídá kanály</h3>
-      <p>Kick, Twitch i YouTube. Vložíš odkaz na kanál a Klipni počká, až začne vysílat.</p>
+      <p>Kick a Twitch. Vložíš odkaz na kanál a Klipni počká, až začne vysílat.</p>
     </div>
     <div class="karta">
       <h3>Najde zajímavé chvíle</h3>
@@ -66,13 +66,16 @@
     nahrát na <strong>tvůj vlastní kanál YouTube</strong>, když u klipu klikneš na
     <em>Na YouTube</em>.</p>
   <ul>
+    <li>Před přihlášením v Klipni zaškrtneš souhlas se <a href="soukromi.html">Zásadami ochrany
+      soukromí</a> a <a href="podminky.html">Podmínkami použití</a>.</li>
     <li>Klipni žádá Google jen o dvě oprávnění: <strong>nahrávat videa</strong> na tvůj kanál
       a <strong>zjistit jméno tvého kanálu</strong>, aby ti ukázal, kam se bude nahrávat.</li>
     <li>Nic se nenahrává samo. Název, popis a viditelnost videa vybíráš ty.</li>
     <li>Heslo zadáváš jen na stránce Googlu. Přihlášení zůstane zašifrované jen ve tvém počítači.</li>
     <li>Klipni nemá žádný server a autorovi se nic neposílá: žádné statistiky ani sledování.</li>
     <li>Přístup zrušíš tlačítkem <em>Odhlásit</em> v Klipni nebo na
-      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <a href="https://security.google.com/settings/security/permissions">stránce oprávnění účtu Google</a>. Při dalším spuštění Klipni zjistí, že přístup
+      neplatí, a uložené přihlášení smaže.</li>
   </ul>
   <p>Podrobnosti jsou v <a href="soukromi.html">Zásadách ochrany soukromí</a>.</p>
 
@@ -86,14 +89,15 @@
 
   <section id="english" lang="en">
     <h2>Klipni in English</h2>
-    <p>Klipni is a free Windows desktop app. It watches live streams on Kick, Twitch and YouTube
+    <p>Klipni is a free Windows desktop app. It watches live streams on Kick and Twitch
       that the user is allowed to clip, finds highlights automatically (from audio, voice and chat)
       and makes short vertical or horizontal clips with subtitles. Speech is transcribed locally
-      on the user's computer.</p>
+      on the user's computer. Klipni does not download anything from YouTube.</p>
 
     <h3>How Klipni uses Google user data</h3>
-    <p>Signing in with Google is optional. It is used only to upload a finished clip to the user's
-      own YouTube channel when the user clicks the upload button for that clip.</p>
+    <p>Klipni uses YouTube API Services. Signing in with Google is optional. It is used only to
+      upload a finished clip to the user's own YouTube channel when the user clicks the upload button
+      for that clip. Before signing in, the user agrees to Klipni's Privacy Policy and Terms of Use.</p>
     <ul>
       <li><code>youtube.upload</code> – to upload the one video the user chose, with the title,
         description and privacy status the user set in the upload dialog. Nothing is uploaded in
@@ -103,8 +107,9 @@
       <li>The sign-in token and channel name are stored only on the user's computer, encrypted
         with Windows DPAPI. Klipni has no server; no Google user data is sent to the developer
         or to anyone else, and none of it is used for advertising or to train AI models.</li>
-      <li>Users can revoke access with the <em>Odhlásit</em> (Sign out) button in Klipni or at
-        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li>Users can revoke access with the <em>Odhlásit</em> (Sign out) button in Klipni or on the
+        <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. Klipni checks the sign-in every time it starts
+        and deletes the stored data if access was revoked.</li>
     </ul>
     <p>Klipni's use and transfer to any other app of information received from Google APIs will
       adhere to the
@@ -119,6 +124,7 @@
   <div class="obal">
     <p><a href="soukromi.html">Zásady ochrany soukromí</a> ·
       <a href="soukromi.html#english">Privacy Policy</a> ·
+      <a href="podminky.html">Podmínky použití / Terms of Use</a> ·
       <a href="https://www.youtube.com/t/terms">Podmínky služby YouTube / YouTube Terms of Service</a></p>
     <p>© 2026 Klipni. Klipni není spojený se společností Google, YouTube, Kick ani Twitch.
       YouTube je ochranná známka společnosti Google LLC. /
