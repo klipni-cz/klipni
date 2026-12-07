@@ -14,7 +14,7 @@
   <a class="zpet" href="index.html">← Klipni</a>
 
   <h1>Zásady ochrany soukromí – Klipni</h1>
-  <p>Platí od 6. 12. 2026. (<a href="#english">English version below.</a>)</p>
+  <p>Platí od 7. 12. 2026. (<a href="#english">English version below.</a>)</p>
   <p>Kontakt: <a href="mailto:rudaplesingr@gmail.com">rudaplesingr@gmail.com</a></p>
 
   <h2>Krátce</h2>
@@ -73,6 +73,43 @@
     <a href="https://developers.google.com/terms/api-services-user-data-policy">Zásadami pro
     uživatelská data služeb Google API</a>, včetně požadavků na omezené použití (Limited Use).</p>
 
+  <h2 id="tiktok">Přihlášení přes TikTok a posílání klipů do TikToku</h2>
+  <p>Přihlášení přes TikTok (TikTok Login Kit) je dobrovolné a slouží jen k tomu, abys mohl
+    hotový klip poslat do svého účtu TikTok jako koncept.</p>
+  <ul>
+    <li>Před přihlášením v Klipni zaškrtneš souhlas s těmito zásadami a s
+      <a href="podminky.html">Podmínkami použití</a>.</li>
+    <li>Klipni žádá TikTok jen o tato oprávnění:
+      <ul>
+        <li><strong>číst základní údaje účtu</strong> (<code>user.info.basic</code>) – Klipni z nich
+          použije jen zobrazované jméno, ID účtu pro Klipni (open_id) a profilový obrázek, aby ukázal,
+          kdo je přihlášený. Obrázek se jen zobrazí, neukládá se,</li>
+        <li><strong>posílat videa do tvého účtu jako koncept</strong> (<code>video.upload</code>).</li>
+      </ul>
+    </li>
+    <li>Klip se pošle <strong>jen když u klipu klikneš na Do TikToku</strong> a odeslání potvrdíš.
+      TikTok ti pak pošle upozornění v aplikaci TikTok, kde video upravíš a zveřejníš sám. Klipni
+      na TikToku nic samo nezveřejňuje.</li>
+    <li>Heslo k účtu TikTok Klipni nikdy nevidí – zadáváš ho jen na stránce TikToku.</li>
+    <li>Přihlášení (přístupový a obnovovací token), zobrazované jméno a ID účtu se ukládají
+      <strong>jen na tvém počítači</strong>, zašifrované pomocí Windows (DPAPI), v souboru
+      <code>%APPDATA%\Klipni\tiktok_ucet.bin</code>. U poslaného klipu si Klipni do souboru klipu ve
+      složce Videa poznamená ID odeslání od TikToku, jeho stav a jméno účtu. Údaje od TikToku se nikam
+      jinam neposílají, nikomu se nepředávají a nepoužívají se k reklamě ani k trénování umělé
+      inteligence.</li>
+    <li><strong>Kontrola přihlášení:</strong> při každém spuštění (a pak jednou denně) Klipni ověří
+      u TikToku, že přihlášení pořád platí. Když jsi přístup zrušil, Klipni uložené přihlášení smaže.</li>
+    <li>Data posílá Klipni jen přímo TikToku (přihlášení a video, které pošleš).</li>
+    <li><strong>Zrušení přístupu:</strong> tlačítko <strong>Odhlásit</strong> na stránce Přihlášení zruší
+      přístup u TikToku a smaže uložené přihlášení. Klipni můžeš odebrat i v nastavení účtu TikTok
+      v oprávněních aplikací. Klipni pak uložené přihlášení smaže při dalším spuštění.</li>
+    <li>Posíláním klipů souhlasíš s
+      <a href="https://www.tiktok.com/legal/page/eea/terms-of-service/en">Podmínkami služby TikTok</a>
+      a se <a href="https://www.tiktok.com/community-guidelines">Zásadami komunity</a>. Jak TikTok
+      zachází s tvými údaji, popisují
+      <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/en">Zásady ochrany osobních údajů TikTok</a>.</li>
+  </ul>
+
   <h2>Údaje v počítači a cookies</h2>
   <p>Klipni ukládá data jen ve tvém počítači (nastavení, dočasný záznam streamu, klipy a
     zašifrované přihlášení – viz výše). Nepoužívá cookies ani podobné sledovací technologie a
@@ -95,7 +132,7 @@
 
   <section id="english" lang="en">
     <h1>Privacy Policy – Klipni</h1>
-    <p>Effective 6 December 2026.</p>
+    <p>Effective 7 December 2026.</p>
     <p>Contact: <a href="mailto:rudaplesingr@gmail.com">rudaplesingr@gmail.com</a></p>
 
     <h2>Summary</h2>
@@ -156,6 +193,43 @@
       APIs will adhere to the
       <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
       User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2 id="tiktok-en">TikTok sign-in and sending clips to TikTok</h2>
+    <p>Signing in with TikTok (TikTok Login Kit) is optional. It is used only to send a finished
+      clip to your own TikTok account as a draft.</p>
+    <ul>
+      <li>Before signing in, you tick a box in Klipni to agree to this policy and to the
+        <a href="podminky.html#english">Terms of Use</a>.</li>
+      <li>Klipni requests only these TikTok scopes:
+        <ul>
+          <li><code>user.info.basic</code> – Klipni uses only your display name, your account ID for
+            this app (open_id) and your profile picture, to show which account is signed in. The
+            picture is only displayed, never stored;</li>
+          <li><code>video.upload</code> – to send a clip to your TikTok account as a draft.</li>
+        </ul>
+      </li>
+      <li>A clip is sent <strong>only when you click Do TikToku</strong> for a clip and confirm. TikTok
+        then notifies you in the TikTok app; you edit and publish the video there yourself. Klipni
+        never publishes anything on TikTok by itself.</li>
+      <li>Klipni never sees your TikTok password; you enter it only on TikTok's page.</li>
+      <li>The sign-in (access and refresh token), your display name and account ID are stored
+        <strong>only on your computer</strong>, encrypted with Windows DPAPI, in
+        <code>%APPDATA%\Klipni\tiktok_ucet.bin</code>. For a clip you sent, Klipni notes the TikTok
+        upload ID, its status and the account name in the clip's file in your Videos folder. Data
+        received from TikTok is not sent anywhere else, is not shared with anyone and is not used
+        for advertising or to train AI models.</li>
+      <li><strong>Token check:</strong> every time Klipni starts (and then once a day), it checks with
+        TikTok that the sign-in is still valid. If you revoked access, Klipni deletes the stored sign-in.</li>
+      <li>Klipni sends data only directly to TikTok (sign-in and the video you send).</li>
+      <li><strong>Revoking access:</strong> the <strong>Odhlásit</strong> (Sign out) button revokes the token at
+        TikTok and deletes it from your computer. You can also remove Klipni in the app permissions in
+        your TikTok account settings. Klipni then deletes the stored sign-in the next time it starts.</li>
+      <li>By sending clips you agree to the
+        <a href="https://www.tiktok.com/legal/page/eea/terms-of-service/en">TikTok Terms of Service</a>
+        and the <a href="https://www.tiktok.com/community-guidelines">Community Guidelines</a>. See the
+        <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/en">TikTok Privacy Policy</a> for
+        how TikTok handles your data.</li>
+    </ul>
 
     <h2>Data on your device and cookies</h2>
     <p>Klipni stores data only on your computer (settings, the temporary stream recording, clips
