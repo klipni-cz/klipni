@@ -14,7 +14,7 @@
   <a class="zpet" href="index.html">← Klipni</a>
 
   <h1>Zásady ochrany soukromí – Klipni</h1>
-  <p>Platí od 7. 12. 2026. (<a href="#english">English version below.</a>)</p>
+  <p>Platí od 10. 12. 2026. (<a href="#english">English version below.</a>)</p>
   <p>Kontakt: <a href="mailto:rudaplesingr@gmail.com">rudaplesingr@gmail.com</a></p>
 
   <h2>Krátce</h2>
@@ -27,12 +27,16 @@
     <li><strong>Streamy.</strong> Když hlídáš kanál na Kicku nebo Twitchi, Klipni stahuje veřejný
       obraz a zvuk streamu (přes program streamlink) a průběžný záznam drží jen dočasně ve složce
       <code>%LOCALAPPDATA%\Klipni</code>. Hotové klipy ukládá do složky Videa na tvém počítači.
-      Z YouTube Klipni nic nestahuje.</li>
+      Ke každému klipu si tam nechá i kus původního záznamu (asi minutu), aby šel klip upravit,
+      a po nastavené době (výchozí 7 dní) ho smaže. Z YouTube Klipni nic nestahuje.</li>
     <li><strong>Titulky.</strong> Řeč v klipu přepisuje model Whisper přímo na tvém počítači. Model
       se jednou stáhne ze serveru Hugging Face; nahrávky se nikam neposílají.</li>
     <li><strong>Chat.</strong> Pro hledání zajímavých chvil může Klipni číst veřejný chat streamu
       (z Twitche anonymně). Chat se nikam neukládá ani neposílá.</li>
-    <li><strong>Nastavení</strong> je v souboru <code>%APPDATA%\Klipni\nastaveni.json</code> na tvém počítači.</li>
+    <li><strong>Nastavení</strong> je v souboru <code>%APPDATA%\Klipni\nastaveni.json</code> na tvém počítači. Logo, které si vybereš do rohu klipů, je jako kopie v <code>%APPDATA%\Klipni\logo.png</code> a nikam se neposílá (jen je vidět v klipech, které sám nahraješ).</li>
+    <li><strong>Nové verze.</strong> Při spuštění se Klipni jednou zeptá GitHubu (<code>api.github.com</code>),
+      jaké je číslo nejnovější verze Klipni. GitHub při tom vidí jen IP adresu tvého počítače a verzi
+      Klipni, nic dalšího se neposílá. Vypnout to jde v Nastavení (Aplikace → Hlídat nové verze).</li>
   </ul>
 
   <h2>Přihlášení přes Google a nahrávání na YouTube</h2>
@@ -49,8 +53,9 @@
           Obrázek se jen zobrazí, neukládá se.</li>
       </ul>
     </li>
-    <li>Video se nahraje <strong>jen když u klipu klikneš na Nahrát</strong>. Název, popis a
-      viditelnost vybíráš ty.</li>
+    <li>Video se nahraje <strong>jen když klikneš na ikonu YouTube u klipu (nebo u klipů, které
+      jsi vybral) a potom na Nahrát</strong>. Viditelnost vybíráš ty, název a popis napíšeš sám
+      nebo necháš předvyplněné.</li>
     <li>Heslo k účtu Google Klipni nikdy nevidí – zadáváš ho jen na stránce Googlu.</li>
     <li>Přihlášení (tzv. obnovovací token) a jméno kanálu se ukládají <strong>jen na tvém
       počítači</strong>, zašifrované pomocí Windows (DPAPI), v souboru
@@ -87,7 +92,7 @@
         <li><strong>posílat videa do tvého účtu jako koncept</strong> (<code>video.upload</code>).</li>
       </ul>
     </li>
-    <li>Klip se pošle <strong>jen když u klipu klikneš na Do TikToku</strong> a odeslání potvrdíš.
+    <li>Klip se pošle <strong>jen když klikneš na ikonu TikToku u klipu (nebo u vybraných klipů)</strong> a odeslání potvrdíš.
       TikTok ti pak pošle upozornění v aplikaci TikTok, kde video upravíš a zveřejníš sám. Klipni
       na TikToku nic samo nezveřejňuje.</li>
     <li>Heslo k účtu TikTok Klipni nikdy nevidí – zadáváš ho jen na stránce TikToku.</li>
@@ -110,12 +115,58 @@
       <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/en">Zásady ochrany osobních údajů TikTok</a>.</li>
   </ul>
 
+  <h2 id="instagram">Přihlášení přes Facebook a zveřejnění klipů na Instagramu</h2>
+  <p>Klipni používá <strong>Instagram API</strong> od společnosti Meta (s přihlášením přes Facebook).
+    Přihlášení je dobrovolné a slouží jen k tomu, abys mohl hotový klip zveřejnit jako Reel na svém
+    profesionálním účtu Instagram.</p>
+  <ul>
+    <li>Před přihlášením v Klipni zaškrtneš souhlas s těmito zásadami a s
+      <a href="podminky.html">Podmínkami použití</a>.</li>
+    <li>Klipni žádá Facebook jen o tato oprávnění:
+      <ul>
+        <li><strong>číst základní údaje účtu Instagram</strong> (<code>instagram_basic</code>) – Klipni z nich
+          použije jen uživatelské jméno, ID účtu a profilový obrázek, aby ukázal, kdo je přihlášený.
+          Obrázek se jen zobrazí, neukládá se,</li>
+        <li><strong>zveřejnit klip na tvém účtu Instagram</strong> (<code>instagram_content_publish</code>),</li>
+        <li><strong>najít tvou facebookovou stránku</strong> (<code>pages_show_list</code>,
+          <code>pages_read_engagement</code>) – Instagram je propojený se stránkou; Klipni z ní použije
+          jen jméno a ID stránky.</li>
+      </ul>
+    </li>
+    <li>Klip se zveřejní <strong>jen když klikneš na ikonu Instagramu u klipu (nebo u vybraných
+      klipů) a potom na Zveřejnit</strong>. Popis napíšeš sám nebo necháš předvyplněný. Instagram aplikacím nedovoluje koncepty, takže se Reel
+      zveřejní hned a uvidí ho každý, kdo vidí tvůj profil. Klipni nic samo nezveřejňuje.</li>
+    <li>Heslo k Facebooku ani k Instagramu Klipni nikdy nevidí – zadáváš ho jen na stránce Facebooku.</li>
+    <li>Přihlášení (přístupový token, platí asi 60 dní), uživatelské jméno a ID účtu Instagram, jméno
+      a ID facebookové stránky a ID tvého účtu Facebook pro Klipni se ukládají <strong>jen na tvém
+      počítači</strong>, zašifrované pomocí Windows (DPAPI), v souboru
+      <code>%APPDATA%\Klipni\instagram_ucet.bin</code>. U zveřejněného klipu si Klipni do souboru klipu
+      ve složce Videa poznamená ID příspěvku, odkaz na Reel a uživatelské jméno. Údaje od Mety se nikam
+      jinam neposílají, nikomu se nepředávají a nepoužívají se k reklamě ani k trénování umělé
+      inteligence.</li>
+    <li><strong>Kontrola přihlášení:</strong> při každém spuštění (a pak jednou denně) Klipni ověří
+      u Mety, že přihlášení pořád platí, a obnoví uživatelské jméno. Když jsi přístup zrušil nebo
+      přihlášení vypršelo, Klipni uložené přihlášení smaže.</li>
+    <li>Data posílá Klipni jen přímo Metě (přihlášení a video s popisem, které zveřejníš).</li>
+    <li><strong>Zrušení přístupu:</strong> tlačítko <strong>Odhlásit</strong> na stránce Přihlášení zruší
+      oprávnění Klipni u Facebooku a smaže uložené přihlášení. Klipni můžeš odebrat i v nastavení
+      Facebooku v části
+      <a href="https://www.facebook.com/settings/?tab=business_tools">Obchodní integrace</a>. Klipni pak
+      uložené přihlášení smaže při dalším spuštění. Reels, které už jsou na Instagramu, smažeš
+      v aplikaci Instagram.</li>
+    <li>Zveřejněním klipů souhlasíš s
+      <a href="https://help.instagram.com/581066165581870">Podmínkami použití Instagramu</a>
+      a se <a href="https://help.instagram.com/477434105621119">Zásadami komunity</a>. Jak Meta
+      zachází s tvými údaji, popisují
+      <a href="https://privacycenter.instagram.com/policy">Zásady ochrany osobních údajů Meta</a>.</li>
+  </ul>
+
   <h2>Údaje v počítači a cookies</h2>
   <p>Klipni ukládá data jen ve tvém počítači (nastavení, dočasný záznam streamu, klipy a
     zašifrované přihlášení – viz výše). Nepoužívá cookies ani podobné sledovací technologie a
     nezobrazuje obsah ani reklamy od jiných firem. Web klipni.cz také nepoužívá cookies ani analytiku.</p>
 
-  <h2>Smazání dat</h2>
+  <h2 id="smazani">Smazání dat</h2>
   <p>Všechno, co Klipni uložil, smažeš takto: <strong>Odhlásit</strong> (pokud jsi přihlášený),
     pak smaž složku s programem Klipni, složky <code>%APPDATA%\Klipni</code> a
     <code>%LOCALAPPDATA%\Klipni</code> a podle potřeby své klipy ve složce Videa.</p>
@@ -132,7 +183,7 @@
 
   <section id="english" lang="en">
     <h1>Privacy Policy – Klipni</h1>
-    <p>Effective 7 December 2026.</p>
+    <p>Effective 10 December 2026.</p>
     <p>Contact: <a href="mailto:rudaplesingr@gmail.com">rudaplesingr@gmail.com</a></p>
 
     <h2>Summary</h2>
@@ -145,12 +196,17 @@
       <li><strong>Streams.</strong> While watching a Kick or Twitch channel, Klipni downloads the
         public video and audio of the stream (using streamlink) and keeps the rolling recording only
         temporarily in <code>%LOCALAPPDATA%\Klipni</code>. Finished clips are saved to your
-        Videos folder. Klipni does not download anything from YouTube.</li>
+        Videos folder, together with about a minute of the original recording for each clip so
+        the clip can be edited; Klipni deletes it after the period you set (7 days by default).
+        Klipni does not download anything from YouTube.</li>
       <li><strong>Subtitles.</strong> Speech is transcribed locally by a Whisper model. The model is
         downloaded once from Hugging Face; recordings are never uploaded.</li>
       <li><strong>Chat.</strong> To find interesting moments, Klipni may read the stream's public
         chat (Twitch, anonymously). Chat is not stored or sent anywhere.</li>
-      <li><strong>Settings</strong> are stored in <code>%APPDATA%\Klipni\nastaveni.json</code> on your computer.</li>
+      <li><strong>Settings</strong> are stored in <code>%APPDATA%\Klipni\nastaveni.json</code> on your computer. The logo you pick for the corner of your clips is copied to <code>%APPDATA%\Klipni\logo.png</code> and is not sent anywhere (it only appears in clips you upload yourself).</li>
+      <li><strong>Updates.</strong> When it starts, Klipni asks GitHub (<code>api.github.com</code>) once for
+        the number of the latest Klipni version. GitHub sees only your computer's IP address and the Klipni
+        version; nothing else is sent. You can turn this off in Settings (Aplikace → Hlídat nové verze).</li>
     </ul>
 
     <h2>Google sign-in and YouTube uploads</h2>
@@ -168,8 +224,9 @@
             The picture is only displayed, never stored.</li>
         </ul>
       </li>
-      <li>A video is uploaded <strong>only when you click Upload (Nahrát)</strong> for a clip. You
-        choose its title, description and visibility.</li>
+      <li>A video is uploaded <strong>only when you click the YouTube icon for a clip (or for the clips
+        you selected) and then Upload (Nahrát)</strong>. You choose the visibility; you write the title
+        and description or keep the pre-filled ones.</li>
       <li>Klipni never sees your Google password; you enter it only on Google's page.</li>
       <li>The refresh token and channel name are stored <strong>only on your computer</strong>,
         encrypted with Windows DPAPI, in <code>%APPDATA%\Klipni\google_ucet.bin</code>. Data
@@ -208,7 +265,7 @@
           <li><code>video.upload</code> – to send a clip to your TikTok account as a draft.</li>
         </ul>
       </li>
-      <li>A clip is sent <strong>only when you click Do TikToku</strong> for a clip and confirm. TikTok
+      <li>A clip is sent <strong>only when you click the TikTok icon for a clip (or for the clips you selected)</strong> and confirm. TikTok
         then notifies you in the TikTok app; you edit and publish the video there yourself. Klipni
         never publishes anything on TikTok by itself.</li>
       <li>Klipni never sees your TikTok password; you enter it only on TikTok's page.</li>
@@ -231,13 +288,60 @@
         how TikTok handles your data.</li>
     </ul>
 
+    <h2 id="instagram-en">Facebook sign-in and publishing clips on Instagram</h2>
+    <p>Klipni uses the <strong>Instagram API</strong> by Meta (with Facebook Login). Signing in is
+      optional. It is used only to publish a finished clip as a Reel on your own Instagram
+      professional account.</p>
+    <ul>
+      <li>Before signing in, you tick a box in Klipni to agree to this policy and to the
+        <a href="podminky.html#english">Terms of Use</a>.</li>
+      <li>Klipni requests only these permissions:
+        <ul>
+          <li><code>instagram_basic</code> – Klipni uses only your Instagram username, account ID and
+            profile picture, to show which account is signed in. The picture is only displayed, never
+            stored;</li>
+          <li><code>instagram_content_publish</code> – to publish a clip on your Instagram account;</li>
+          <li><code>pages_show_list</code> and <code>pages_read_engagement</code> – to find the Facebook Page
+            your Instagram account is linked to; Klipni uses only the Page's name and ID.</li>
+        </ul>
+      </li>
+      <li>A clip is published <strong>only when you click the Instagram icon for a clip (or for the clips
+        you selected) and then Zveřejnit</strong> (Publish). You write the caption or keep the pre-filled one. Instagram does not allow drafts
+        for apps, so the Reel is published right away and anyone who can see your profile can see it.
+        Klipni never publishes anything by itself.</li>
+      <li>Klipni never sees your Facebook or Instagram password; you enter it only on Facebook's page.</li>
+      <li>The sign-in (an access token valid for about 60 days), your Instagram username and account ID,
+        the Facebook Page name and ID, and your Facebook user ID for this app are stored <strong>only on
+        your computer</strong>, encrypted with Windows DPAPI, in
+        <code>%APPDATA%\Klipni\instagram_ucet.bin</code>. For a clip you published, Klipni notes the post
+        ID, the link to the Reel and the username in the clip's file in your Videos folder. Data received
+        from Meta is not sent anywhere else, is not shared with anyone and is not used for advertising or
+        to train AI models.</li>
+      <li><strong>Token check:</strong> every time Klipni starts (and then once a day), it checks with Meta
+        that the sign-in is still valid and refreshes the username. If you revoked access or the sign-in
+        expired, Klipni deletes the stored sign-in.</li>
+      <li>Klipni sends data only directly to Meta (sign-in and the video with the caption you
+        publish).</li>
+      <li><strong>Revoking access:</strong> the <strong>Odhlásit</strong> (Sign out) button removes
+        Klipni's permissions at Facebook and deletes the sign-in from your computer. You can also remove
+        Klipni in your Facebook settings under
+        <a href="https://www.facebook.com/settings/?tab=business_tools">Business integrations</a>. Klipni
+        then deletes the stored sign-in the next time it starts. Reels already on Instagram are deleted in
+        the Instagram app.</li>
+      <li>By publishing clips you agree to the
+        <a href="https://help.instagram.com/581066165581870">Instagram Terms of Use</a> and the
+        <a href="https://help.instagram.com/477434105621119">Community Guidelines</a>. See the
+        <a href="https://privacycenter.instagram.com/policy">Meta Privacy Policy</a> for how Meta handles
+        your data.</li>
+    </ul>
+
     <h2>Data on your device and cookies</h2>
     <p>Klipni stores data only on your computer (settings, the temporary stream recording, clips
       and the encrypted sign-in, see above). It does not use cookies or similar tracking
       technologies, and it does not show content or ads from third parties. The klipni.cz website
       does not use cookies or analytics either.</p>
 
-    <h2>Deleting your data</h2>
+    <h2 id="deleting">Deleting your data</h2>
     <p>Click <strong>Odhlásit</strong> (if signed in), then delete the Klipni program folder, the
       folders <code>%APPDATA%\Klipni</code> and <code>%LOCALAPPDATA%\Klipni</code>, and, if you wish, your
       clips in the Videos folder.</p>
