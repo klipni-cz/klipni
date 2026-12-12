@@ -14,7 +14,7 @@
   <a class="zpet" href="index.html">← Klipni</a>
 
   <h1>Zásady ochrany soukromí – Klipni</h1>
-  <p>Platí od 10. 12. 2026. (<a href="#english">English version below.</a>)</p>
+  <p>Platí od 12. 12. 2026. (<a href="#english">English version below.</a>)</p>
   <p>Kontakt: <a href="mailto:rudaplesingr@gmail.com">rudaplesingr@gmail.com</a></p>
 
   <h2>Krátce</h2>
@@ -115,6 +115,17 @@
       <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/en">Zásady ochrany osobních údajů TikTok</a>.</li>
   </ul>
 
+  <h2 id="ochrana">Jak Klipni chrání tvoje údaje</h2>
+  <p>Citlivé údaje, se kterými Klipni pracuje, jsou přihlášení ke Googlu (YouTube) a k TikToku: obnovovací token a jméno a ID tvého kanálu nebo účtu. Klipni je chrání takto:</p>
+  <ul>
+    <li><strong>Šifrované spojení:</strong> Klipni komunikuje s Googlem a TikTokem jen přes HTTPS (TLS) a ověřuje jejich certifikáty. Tvoje údaje nikdy nejdou nešifrovaně ani přes jiný server.</li>
+    <li><strong>Bezpečné přihlášení:</strong> přihlašuješ se ve svém prohlížeči přímo na stránce Googlu nebo TikToku, podle standardu OAuth 2.0 pro desktopové aplikace s ochranou PKCE a kontrolou parametru state. Odpověď Klipni přijímá jen na adrese 127.0.0.1 ve tvém počítači. Heslo Klipni nikdy nevidí.</li>
+    <li><strong>Šifrované uložení:</strong> obnovovací token a údaje o účtu se ukládají zašifrované pomocí Windows (DPAPI). Rozšifrovat je jde jen pod tvým účtem Windows na tvém počítači – kopii souboru jinde nikdo nepřečte. Krátkodobý přístupový token drží Klipni jen v paměti a na disk ho nikdy neukládá.</li>
+    <li><strong>Žádný server, žádný přístup autora:</strong> Klipni nemá server ani databázi. Autor Klipni ani nikdo jiný k tvým údajům přístup nemá. Tokeny se nezapisují do záznamů (logů) a neposílají se nikam jinam než Googlu nebo TikToku.</li>
+    <li><strong>Jen nutná oprávnění a co nejméně dat:</strong> Klipni žádá jen oprávnění popsaná výše, profilový obrázek neukládá a uložené údaje o kanálu smaže nejpozději po 30 dnech, když je nejde obnovit.</li>
+    <li><strong>Bezpečnostní chyby:</strong> když se dozvíme o chybě, která by mohla ohrozit tvoje údaje, vydáme opravenou verzi a oznámíme to na klipni.cz. Klipni samo ukáže, že je venku nová verze. Bezpečnostní problém nám můžeš nahlásit na rudaplesingr@gmail.com.</li>
+  </ul>
+
   <h2>Údaje v počítači a cookies</h2>
   <p>Klipni ukládá data jen ve tvém počítači (nastavení, dočasný záznam streamu, klipy a
     zašifrované přihlášení – viz výše). Nepoužívá cookies ani podobné sledovací technologie a
@@ -137,7 +148,7 @@
 
   <section id="english" lang="en">
     <h1>Privacy Policy – Klipni</h1>
-    <p>Effective 10 December 2026.</p>
+    <p>Effective 12 December 2026.</p>
     <p>Contact: <a href="mailto:rudaplesingr@gmail.com">rudaplesingr@gmail.com</a></p>
 
     <h2>Summary</h2>
@@ -240,6 +251,17 @@
         and the <a href="https://www.tiktok.com/community-guidelines">Community Guidelines</a>. See the
         <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/en">TikTok Privacy Policy</a> for
         how TikTok handles your data.</li>
+    </ul>
+
+    <h2 id="protection">How Klipni protects your data</h2>
+    <p>The sensitive data Klipni handles are your Google (YouTube) and TikTok sign-ins: the OAuth refresh token and the name and ID of your channel or account. Klipni protects them as follows:</p>
+    <ul>
+      <li><strong>Encryption in transit:</strong> Klipni communicates with Google and TikTok only over HTTPS (TLS) and verifies their certificates. Your data never travels unencrypted or through any other server.</li>
+      <li><strong>Secure sign-in:</strong> you sign in in your own web browser, directly on Google's or TikTok's page, using OAuth 2.0 for desktop apps with PKCE and a state check. Klipni receives the response only at 127.0.0.1 on your computer. Klipni never sees your password.</li>
+      <li><strong>Encryption at rest:</strong> the refresh token and account details are stored encrypted with Windows DPAPI. They can be decrypted only by your Windows user account on your computer; a copy of the file cannot be read anywhere else. The short-lived access token is kept only in memory and is never written to disk.</li>
+      <li><strong>No server, no developer access:</strong> Klipni has no server and no database. Neither the developer of Klipni nor anyone else can access your data. Tokens are never written to log files and are never sent anywhere other than to Google or TikTok.</li>
+      <li><strong>Least privilege and data minimization:</strong> Klipni requests only the scopes listed above, does not store your profile picture, and deletes stored channel details after at most 30 days if it cannot refresh them.</li>
+      <li><strong>Security fixes:</strong> if we learn of a problem that could put your data at risk, we release a fixed version and announce it on klipni.cz, and Klipni shows that a new version is available. You can report security problems to rudaplesingr@gmail.com.</li>
     </ul>
 
     <h2>Data on your device and cookies</h2>

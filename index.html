@@ -160,6 +160,9 @@
       <li>The sign-in token and channel name are stored only on the user's computer, encrypted
         with Windows DPAPI. Klipni has no server; no Google user data is sent to the developer
         or to anyone else, and none of it is used for advertising or to train AI models.</li>
+      <li>Data protection: Klipni talks to Google only over HTTPS (TLS), signs in with OAuth 2.0
+        with PKCE, keeps the access token only in memory and stores the refresh token encrypted with
+        Windows DPAPI. See <a href="soukromi.html#protection">How Klipni protects your data</a>.</li>
       <li>Users can revoke access with the <em>Odhlásit</em> (Sign out) button in Klipni or on the
         <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. Klipni checks the sign-in every time it starts
         and deletes the stored data if access was revoked.</li>
